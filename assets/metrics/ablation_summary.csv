@@ -1,0 +1,13 @@
+condition,run,seeds,n_steps,final_eval,step_s,category,eval_mode
+"Baseline (lr 3e-6)",set2_eta1,2,100,0.682,19.3,baseline,greedy
+"Baseline (lr 3e-6)",set2_eta1_s2027,2,100,0.694,19.3,baseline,greedy
+"lr 1e-6",set2_eta1_lr1e-6,1,100,0.664,20.9,lr,greedy
+"lr 1e-5",set2_eta1_lr1e-5,1,100,0.504,20.6,lr,greedy
+"2 minibatches",set2_eta1_mb2,1,100,0.682,27.6,mb,greedy
+"4 minibatches",set2_eta1_mb4,1,100,0.644,26.0,mb,greedy
+"Filter ($\eta=1$)",set2_eta1_filter,1,100,0.682,38.4,filter,greedy
+"Filter ($\eta=2$)",set2_eta2_filter,1,100,0.674,29.6,filter,greedy
+"Batch 64",set3_eta1_b64,1,50,0.674,36.2,batch,greedy
+"Batch 128",set3_eta1_b128,1,25,0.658,75.3,batch,greedy
+"3× budget (b128, lr 6e-6)",set3_eta1_b128_lr6e-6_long,1,75,0.664,83.6,batch,greedy
+"SFT cold start (3 ep, sampled)",sft_openr1_16k_3ep,1,,0.604,,sft,"sampled (T=0.6, p=0.95, 8k)"

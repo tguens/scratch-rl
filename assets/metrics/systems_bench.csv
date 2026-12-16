@@ -1,0 +1,6 @@
+benchmark,variant,peak_mem_gb,step_time_ms,step_time_s
+chunked_logprobs,"Full fp32 logits",26.9,218,
+chunked_logprobs,"Chunked (C=1024)",14.2,250,
+chunked_logprobs,"Chunked + torch.compile",12.9,209,
+sequence_packing,"Padded batches",,,61.8
+sequence_packing,"Packed + FlashAttn varlen",,,19.3

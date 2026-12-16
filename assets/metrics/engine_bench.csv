@@ -1,0 +1,6 @@
+engine,label,total_s,wait_s,train_s,sync_s,tok_s,logp_diff
+minitorch_32_sync,"MiniTorchServer (32 slots, sync)",9.94,8.88,0.99,0.06,1411,0.0093
+minitorch_64_sync,"MiniTorchServer (64 slots, sync)",6.30,5.22,1.01,0.06,2232,0.0092
+minitorch_64_keep,"MiniTorchServer (64 slots, $\eta=1$)",4.78,3.77,0.99,0.03,2634,0.0100
+vllm_sync,"vLLM (sync)",2.85,1.63,1.06,0.16,5359,0.0085
+vllm_keep,"vLLM ($\eta=1$)",1.55,0.47,0.95,0.14,8410,0.0107

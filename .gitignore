@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.DS_Store
+checkpoints/
+runs/
+results/
+/plots/
+trace.json
+
+# Local notebooks and GPU/coursework material for the next stage.
+alignment/
+3_train_rl.py
+notebook.ipynb
+*.code-workspace
+
+# Local project notes.
+PROJECT.md
+
+# Local only: old code, data copied from the GPU box.
+/archive/
+/cache_box/
+
+# Run outputs (metrics JSONL, wandb offline runs)
+.cache/
+wandb/
+
+# Private runbooks, night scripts, and raw lab notes
+_private/
+
+# Local-only MATH dataset (rebuilt locally via scripts/_ai_make_math.py; not committed)
+/data/math/

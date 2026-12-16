@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="740" viewBox="0 0 1510 740">
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="75.12" font-family="Arial,Helvetica,sans-serif" font-size="36" fill="#243447">Async RL: the simple loop</text>
+<text x="60" y="113.32" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#627084">Generate experience, learn from it, and send updated weights back.</text>
+<rect x="255" y="166" width="530" height="340" rx="12" fill="#f2f8fd" stroke="#b6cee3" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="280" y="202.56" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#2874b4">SAMPLER</text>
+<text x="280" y="232.56" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#627084">Continuously produces rollouts</text>
+<rect x="1100" y="166" width="360" height="340" rx="12" fill="#f3faf7" stroke="#b4d7ca" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="1125" y="202.56" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#278468">TRAINER</text>
+<text x="1125" y="232.56" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#627084">Learns from completed batches</text>
+<rect x="60" y="280" width="160" height="150" rx="12" fill="#f2f4f7" stroke="#91a1b2" stroke-width="2"/>
+<text x="80" y="327.08" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#243447">Prompts</text>
+<text x="80" y="370.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#627084">Training</text>
+<text x="80" y="395.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#627084">dataset</text>
+<rect x="280" y="270" width="255" height="200" rx="12" fill="#dceefe" stroke="#2874b4" stroke-width="2"/>
+<text x="300" y="316.92" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#2874b4">Generate</text>
+<text x="300" y="358.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">Policy model</text>
+<text x="300" y="383.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">Continuous batching</text>
+<text x="300" y="408.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447"></text>
+<text x="300" y="433.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">vLLM / MiniTorch</text>
+<rect x="585" y="270" width="175" height="200" rx="12" fill="#e8f3fd" stroke="#2874b4" stroke-width="2"/>
+<text x="605" y="316.92" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#2874b4">Score</text>
+<text x="605" y="357.48" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">Grade each</text>
+<text x="605" y="381.23" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">completion</text>
+<text x="605" y="404.98" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447"></text>
+<text x="605" y="428.73" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">Attach reward</text>
+<rect x="820" y="270" width="225" height="200" rx="12" fill="#fff2d9" stroke="#be8734" stroke-width="2"/>
+<text x="840" y="316.0" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#96651f">Rollout queue</text>
+<text x="840" y="360.48" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">Tokens + rewards</text>
+<text x="840" y="384.23" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">Behavior log-probs</text>
+<text x="840" y="407.98" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#243447">Policy version</text>
+<text x="820" y="501.64" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#627084">Buffers completed groups</text>
+<rect x="1125" y="270" width="310" height="200" rx="12" fill="#def2e9" stroke="#278468" stroke-width="2"/>
+<text x="1145" y="316.92" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#278468">Update policy</text>
+<text x="1145" y="361.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">Filter stale rollouts</text>
+<text x="1145" y="386.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">Compute advantages + loss</text>
+<text x="1145" y="411.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">Take optimizer step</text>
+<polyline points="230,355 270,355" fill="none" stroke="#243447" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="259.1946347717679,360.21958640933474 270,355 259.1946347717679,349.78041359066526" fill="none" stroke="#243447" stroke-width="2"/>
+<polyline points="545,355 575,355" fill="none" stroke="#243447" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="564.1946347717678,360.21958640933474 575,355 564.1946347717678,349.78041359066526" fill="none" stroke="#243447" stroke-width="2"/>
+<polyline points="770,355 810,355" fill="none" stroke="#243447" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="799.1946347717678,360.21958640933474 810,355 799.1946347717678,349.78041359066526" fill="none" stroke="#243447" stroke-width="2"/>
+<polyline points="1055,355 1115,355" fill="none" stroke="#243447" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1104.1946347717678,360.21958640933474 1115,355 1104.1946347717678,349.78041359066526" fill="none" stroke="#243447" stroke-width="2"/>
+<text x="774" y="333.8" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#627084">push</text>
+<text x="1062" y="333.8" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#627084">batch</text>
+<polyline points="1280,480 1280,590 407.5,590 407.5,480" fill="none" stroke="#7950b3" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<polyline points="412.71958640933474,490.8053652282321 407.5,480 402.28041359066526,490.8053652282321" fill="none" stroke="#7950b3" stroke-width="2"/>
+<text x="620" y="568.24" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#7950b3">Updated weights + policy version</text>
+<text x="705" y="621.56" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#627084">After each optimizer step</text>
+<rect x="60" y="664" width="1400" height="54" rx="12" fill="#f5f7fa" stroke="#e6eaf0" stroke-width="1"/>
+<text x="83" y="698.4" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#243447">ASYNC  Sampling and training overlap; weight transfer briefly pauses generation.</text>
+</svg>
